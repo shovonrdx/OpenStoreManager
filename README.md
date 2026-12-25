@@ -10,7 +10,7 @@
 [![Shizuku](https://img.shields.io/badge/Shizuku-UID%202000%20(Non--Root)-000000?style=for-the-badge)](https://shizuku.rikka.app/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Download Latest APK](https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest) · [Features](#-features) · [Safety Architecture](#-safety-guardrails) · [Setup Guide](#-setup--shizuku) · [Build From Source](#%EF%B8%8F-building-from-source)
+[Download Latest APK](https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest) · [UI Showcase](#-ui-showcase) · [Features](#-features) · [Safety Architecture](#-safety-guardrails) · [Setup Guide](#-setup--shizuku) · [Build From Source](#%EF%B8%8F-building-from-source)
 
 </div>
 
@@ -21,6 +21,25 @@
 **OpenStore Manager** is an open-source Android developer utility built with **Kotlin** and **Jetpack Compose (Material 3)**. Inspired by high-contrast minimal developer tools (crisp white light mode, pitch-black AMOLED dark mode, `#FACC15` electric yellow accents, and monospace telemetry), it helps you replace proprietary OEM bloatware with curated open-source apps directly from **official GitHub Releases** — without requiring root access.
 
 Privileged ADB-level (`UID 2000`) operations run through a dedicated **Shizuku `UserService`** (`IShellUserService.aidl`) with strict argument validation and a hardcoded **Bootloop Protection Blocklist**.
+
+---
+
+## 📸 UI Showcase
+
+### 1. Hardware Telemetry Dashboard & OpenStore FOSS Directory
+*AMOLED pitch-black surfaces with `#FACC15` electric yellow accents: live Shizuku UID 2000 status, RAM/Storage/Battery health readouts, and curated GitHub Release FOSS cards with automatic OEM stock equivalent detection.*
+
+![OpenStore Manager Dashboard and OpenStore UI](docs/images/ui-dashboard-openstore.jpg)
+
+### 2. Safe 6-Step Replace Pipeline & Net Manager (Private DNS / Ad Shield)
+*Real-time SHA-256 checksum & VirusTotal v3 verification before silent Shizuku installation, alongside live Rx/Tx network throughput, TCP ping latency testing, AdBlocker shield, and one-click Private DNS switching.*
+
+![OpenStore Manager Replace Pipeline and Net Manager UI](docs/images/ui-pipeline-netmanager.jpg)
+
+### 3. Light & AMOLED Dark Themes — Keystore Vault & AI Safe-Debloat Advisor
+*Crisp high-contrast Light mode Settings with Android Keystore-encrypted API keys and Gemini model picker, paired with the AI Safe-Debloat Advisor protected by the non-overridable hardcoded BootloopGuard.*
+
+![OpenStore Manager Settings Light Mode and AI Safe-Debloat Advisor UI](docs/images/ui-settings-ai-advisor.jpg)
 
 ---
 
