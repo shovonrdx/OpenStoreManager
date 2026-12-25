@@ -4,13 +4,13 @@
 
 **Non-Root Shizuku FOSS App Replacer, Hardware Telemetry, Private DNS Manager & AI Safe-Debloat Utility for Android**
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-FACC15?style=for-the-badge&labelColor=000000)](https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.0.0-FACC15?style=for-the-badge&labelColor=000000)](https://github.com/shovonrdx/OpenStoreManager/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](app/build.gradle.kts)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0%20%7C%20Compose%20M3-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](app/build.gradle.kts)
 [![Shizuku](https://img.shields.io/badge/Shizuku-UID%202000%20(Non--Root)-000000?style=for-the-badge)](https://shizuku.rikka.app/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Download Latest APK](https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest) · [UI Showcase](#-ui-showcase) · [Features](#-features) · [Safety Architecture](#-safety-guardrails) · [Setup Guide](#-setup--shizuku) · [Build From Source](#%EF%B8%8F-building-from-source)
+[Download Latest APK](https://github.com/shovonrdx/OpenStoreManager/releases/latest) · [UI Showcase](#-ui-showcase) · [Features](#-features) · [Safety Architecture](#-safety-guardrails) · [Setup Guide](#-setup--shizuku) · [Build From Source](#%EF%B8%8F-building-from-source)
 
 </div>
 
@@ -100,7 +100,7 @@ Curated directory of verified FOSS Android apps sourced from [offa/android-foss]
 
 ## 🚀 Setup & Shizuku
 
-1. Install the latest APK from [Releases](https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest).
+1. Install the latest APK from [Releases](https://github.com/shovonrdx/OpenStoreManager/releases/latest).
 2. *(Recommended)* Install [Shizuku](https://shizuku.rikka.app/guide/setup/) and start it via **Wireless Debugging** (Android 11+) or **ADB**.
 3. Open **OpenStore Manager** and tap **Authorize Shizuku** on the Dashboard banner.
 4. *(Optional)* Open **Settings** to configure your **VirusTotal v3** API key (for pre-install APK scans) and **Gemini** API key (for the AI Safe-Debloat Advisor).
@@ -112,7 +112,7 @@ Curated directory of verified FOSS Android apps sourced from [offa/android-foss]
 **Prerequisites:** JDK 17+, Android SDK (`compileSdk 35`, `build-tools 35.0.0`).
 
 ```bash
-git clone https://github.com/francisrozarioshovon-cell/OpenStoreManager.git
+git clone https://github.com/shovonrdx/OpenStoreManager.git
 cd OpenStoreManager
 
 # Run unit tests (BootloopGuard, CommandSanitizer, FossCatalog, VirusTotal & Gemini parsers)
